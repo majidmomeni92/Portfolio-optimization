@@ -1,0 +1,23 @@
+{
+  "split": "test",
+  "n_periods": 37,
+  "logit_mean": -1.1871788501739502,
+  "logit_std": 0.7238695621490479,
+  "weight_std": 0.03329627215862274,
+  "maximum_weight": 0.2479095607995987,
+  "minimum_weight": 0.002856154227629304,
+  "hhi_mean": 0.06934566795825958,
+  "effective_assets_mean": 16.359272003173828,
+  "turnover_mean": 0.3108696937561035,
+  "binding_period_pct": 0.0,
+  "assets_at_cap_mean": 0.0,
+  "feasibility_sum_error_max": 1.1920928955078125e-07,
+  "feasibility_lower_violation_max": 0.0,
+  "feasibility_cap_violation_max": 0.0,
+  "adjacent_l1_mean": 0.639009952545166,
+  "random_pair_l1_mean": 0.6890695691108704,
+  "adjacent_cosine_mean": 0.6163895726203918,
+  "random_pair_cosine_mean": 0.5759963393211365,
+  "perturbation_l1_mean": 0.023876365274190903,
+  "output_layer_gradient_norm": 1.4865572452545166
+}

@@ -1,0 +1,18 @@
+{
+  "periods_per_year": 52,
+  "test_observations": 37,
+  "transaction_cost": 0.001,
+  "max_weight": 1.0,
+  "markowitz_estimation_sample": "R_train and RF_train only",
+  "markowitz_constraints": {
+    "long_only": true,
+    "fully_invested": true,
+    "max_weight": 1.0
+  },
+  "bootstrap": {
+    "method": "paired circular moving-block bootstrap; centered null p-values; Holm correction across comparisons",
+    "samples": 5000,
+    "block_length": 4,
+    "seed": 2026
+  }
+}

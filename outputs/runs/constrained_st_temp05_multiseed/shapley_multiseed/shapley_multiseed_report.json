@@ -1,0 +1,156 @@
+{
+  "feature_rank_spearman_offdiag_mean": 0.6119487908961594,
+  "portfolio_rank_spearman_offdiag_mean": 0.9432270168855534,
+  "top_features": [
+    {
+      "feature": "retail_sell_per_capita",
+      "mean_abs_shapley_mean": 0.0126308541679827,
+      "mean_abs_shapley_std": 0.0020124859401386514
+    },
+    {
+      "feature": "institutional_buyers_count",
+      "mean_abs_shapley_mean": 0.011202379730138962,
+      "mean_abs_shapley_std": 0.002356729273567099
+    },
+    {
+      "feature": "institutional_buy_value",
+      "mean_abs_shapley_mean": 0.010198453722705319,
+      "mean_abs_shapley_std": 0.0078161331907956
+    },
+    {
+      "feature": "retail_buy_per_capita",
+      "mean_abs_shapley_mean": 0.00902449893319492,
+      "mean_abs_shapley_std": 0.0018664335650142464
+    },
+    {
+      "feature": "tehran_stock_index",
+      "mean_abs_shapley_mean": 0.00884416454196974,
+      "mean_abs_shapley_std": 0.0028393007303875017
+    },
+    {
+      "feature": "retail_buy_volume",
+      "mean_abs_shapley_mean": 0.00790418144717472,
+      "mean_abs_shapley_std": 0.0017089698046760834
+    },
+    {
+      "feature": "institutional_sell_value",
+      "mean_abs_shapley_mean": 0.00746707662226978,
+      "mean_abs_shapley_std": 0.005101292478475138
+    },
+    {
+      "feature": "institutional_sell_per_capita",
+      "mean_abs_shapley_mean": 0.00735391211043856,
+      "mean_abs_shapley_std": 0.0024897034459839896
+    },
+    {
+      "feature": "retail_sell_volume",
+      "mean_abs_shapley_mean": 0.0062774516050012,
+      "mean_abs_shapley_std": 0.00356755616821688
+    },
+    {
+      "feature": "institutional_sellers_count",
+      "mean_abs_shapley_mean": 0.0054472846197586005,
+      "mean_abs_shapley_std": 0.003509496604278656
+    }
+  ],
+  "top_positive_assets": [
+    {
+      "stock": "اعتماد",
+      "portfolio_shapley_mean": 0.12737461910583076,
+      "portfolio_shapley_std": 0.006230271515296447,
+      "positive_seed_fraction": 1.0
+    },
+    {
+      "stock": "افران",
+      "portfolio_shapley_mean": 0.12444235231378112,
+      "portfolio_shapley_std": 0.02191605515920256,
+      "positive_seed_fraction": 1.0
+    },
+    {
+      "stock": "وپاسار",
+      "portfolio_shapley_mean": 0.06892502903938286,
+      "portfolio_shapley_std": 0.021859272972965298,
+      "positive_seed_fraction": 1.0
+    },
+    {
+      "stock": "شبندر",
+      "portfolio_shapley_mean": 0.06555218007415528,
+      "portfolio_shapley_std": 0.016002143982996708,
+      "positive_seed_fraction": 1.0
+    },
+    {
+      "stock": "كالا",
+      "portfolio_shapley_mean": 0.04976391356321978,
+      "portfolio_shapley_std": 0.007666294838240477,
+      "positive_seed_fraction": 1.0
+    },
+    {
+      "stock": "وخارزم",
+      "portfolio_shapley_mean": 0.04013729459547898,
+      "portfolio_shapley_std": 0.004159872519797946,
+      "positive_seed_fraction": 1.0
+    },
+    {
+      "stock": "فملي",
+      "portfolio_shapley_mean": 0.03853846935671748,
+      "portfolio_shapley_std": 0.011891095546664857,
+      "positive_seed_fraction": 1.0
+    },
+    {
+      "stock": "غزر",
+      "portfolio_shapley_mean": 0.030585929309017924,
+      "portfolio_shapley_std": 0.018396633024565012,
+      "positive_seed_fraction": 1.0
+    }
+  ],
+  "top_negative_assets": [
+    {
+      "stock": "فولاد",
+      "portfolio_shapley_mean": -0.03064688182384992,
+      "portfolio_shapley_std": 0.0214364396614429,
+      "negative_seed_fraction": 1.0
+    },
+    {
+      "stock": "هاي وب",
+      "portfolio_shapley_mean": -0.028055608941940542,
+      "portfolio_shapley_std": 0.009071807634875865,
+      "negative_seed_fraction": 1.0
+    },
+    {
+      "stock": "ثاميد",
+      "portfolio_shapley_mean": -0.0260304062332579,
+      "portfolio_shapley_std": 0.00647347806446707,
+      "negative_seed_fraction": 1.0
+    },
+    {
+      "stock": "وتجارت",
+      "portfolio_shapley_mean": -0.024485577922678158,
+      "portfolio_shapley_std": 0.003142359915049077,
+      "negative_seed_fraction": 1.0
+    },
+    {
+      "stock": "كوير",
+      "portfolio_shapley_mean": -0.02258513795145512,
+      "portfolio_shapley_std": 0.002684624178698941,
+      "negative_seed_fraction": 1.0
+    },
+    {
+      "stock": "خگستر",
+      "portfolio_shapley_mean": -0.01621042408858096,
+      "portfolio_shapley_std": 0.00407457455625941,
+      "negative_seed_fraction": 1.0
+    },
+    {
+      "stock": "بركت",
+      "portfolio_shapley_mean": -0.0158601002025534,
+      "portfolio_shapley_std": 0.004079210019207347,
+      "negative_seed_fraction": 1.0
+    },
+    {
+      "stock": "دارا يكم",
+      "portfolio_shapley_mean": -0.0144980145807494,
+      "portfolio_shapley_std": 0.0022133361029383586,
+      "negative_seed_fraction": 1.0
+    }
+  ]
+}

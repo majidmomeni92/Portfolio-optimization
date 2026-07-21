@@ -1,0 +1,39 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.agents/
+.codex/
+
+# Runtime logs and temporary files
+*.log
+*.tmp
+*.bak
+~$*
+
+# Keep only the reference multiseed run in version control.
+outputs/runs/*
+!outputs/runs/constrained_st_temp05_multiseed/
+!outputs/runs/constrained_st_temp05_multiseed/**
+
+# Keep only final multiseed checkpoints in version control.
+models/checkpoints/*
+!models/checkpoints/constrained_st_temp05_multiseed/
+!models/checkpoints/constrained_st_temp05_multiseed/**
+
+# Common local experiment identifiers
+outputs/constraint_diagnostic_local/
+models/checkpoints/constraint_diagnostic_local/

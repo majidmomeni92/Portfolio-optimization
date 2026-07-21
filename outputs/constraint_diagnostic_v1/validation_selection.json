@@ -1,0 +1,5 @@
+{
+  "selected_method": "straight_through_temp05",
+  "reason": "highest validation Sharpe among non-collapsed and feasible methods; tail stability breaks ties",
+  "test_used_for_selection": false
+}
